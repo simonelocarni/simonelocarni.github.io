@@ -1,219 +1,398 @@
+
 <!DOCTYPE html>
 <html lang="it">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bio - Simone Locarni</title>
+
+  <title>Projects - Simone Locarni</title>
+
+  <meta name="description" content="I progetti musicali di Simone Locarni: Belonging, Alianti, Radici e Omaggio a Tom Waits.">
+  <meta name="keywords" content="Simone Locarni, projects, jazz, Belonging, Alianti, Radici, Tom Waits">
+
   <link rel="icon" type="image/png" href="/favicon.png">
+
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
   <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    
-    body, html {
-      height: 100%;
-      font-family: 'Playfair Display', Georgia, serif;
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
     }
-    
+
+    body, html {
+      font-family: 'Playfair Display', Georgia, serif;
+      background-color: #1a1a1a;
+      color: white;
+    }
+
+    /* HERO */
+
     .hero {
-      background-image: url('../images/bio.jpg');
+      background-image: url('../images/projects.jpg');
       background-size: cover;
       background-position: center;
-      background-attachment: fixed;
-      min-height: 100vh;
+      height: 40vh;
+      min-height: 250px;
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 5vh 2vw;
     }
-    
-    .content {
-      background-color: rgba(255, 255, 255, 0.85);
-      color: black;
-      padding: 3em;
-      max-width: 900px;
-      width: 90%;
-      text-align: left;
-    }
-    
-    h1 {
+
+    .hero h1 {
       font-size: 3em;
-      text-align: center;
-      margin-bottom: 1em;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
       font-weight: 400;
     }
-    
-    .lang-section {
-      margin-bottom: 2em;
+
+    /* CONTAINER */
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 3em 2em;
     }
-    
-    .lang-header {
-      font-size: 1.5em;
-      margin-bottom: 0.5em;
-      border-bottom: 1px black;
-      padding-bottom: 0.3em;
+
+    /* INTRO */
+
+    .intro {
+      text-align: center;
+      font-size: 1em;
+      line-height: 1.7;
+      color: #ccc;
+      margin-bottom: 4em;
     }
-    
-    p {
-      font-size: 0.9em;
-      line-height: 1.6;
-      margin-bottom: 1em;
+
+    /* PROGETTI */
+
+    .progetto {
+      margin-bottom: 4em;
+      padding-bottom: 3.5em;
+      border-bottom: 1px solid #333;
     }
-    
+
+    .progetto:last-of-type {
+      border-bottom: none;
+    }
+
+    .progetto-artista {
+      font-size: 1em;
+      color: #aaa;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 0.6em;
+    }
+
+    .progetto-titolo {
+      font-size: 2em;
+      font-weight: 400;
+      letter-spacing: 0.04em;
+      margin-bottom: 1.2em;
+    }
+
+    /* FOTO */
+
+    .progetto-foto {
+      width: 100%;
+      margin-bottom: 1.5em;
+      overflow: hidden;
+    }
+
+    .progetto-foto img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 450px;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .progetto-foto img:hover {
+      transform: scale(1.015);
+    }
+
+    /* FORMAZIONE */
+
+    .progetto-formazione {
+      margin-bottom: 1.5em;
+      color: #ccc;
+      font-size: 1em;
+      line-height: 1.8;
+    }
+
+    /* TESTO */
+
+    .progetto-testo {
+      font-size: 1em;
+      line-height: 1.75;
+      color: #ddd;
+      margin-bottom: 1.5em;
+      text-align: left;
+    }
+
+    /* INFO LINK */
+
+    .progetto-link {
+      display: inline-block;
+      color: white;
+      text-decoration: none;
+      border: 1px solid white;
+      padding: 0.5em 1.5em;
+      font-size: 0.95em;
+      transition: all 0.3s ease;
+      margin-top: 0.5em;
+    }
+
+    .progetto-link:hover {
+      background-color: white;
+      color: black;
+    }
+
+    /* BACK */
+
     .back {
       text-align: center;
-      margin-top: 2em;
+      margin-top: 3em;
+      margin-bottom: 3em;
     }
-    
+
     .back a {
-      color: black;
-      border: 2px black;
+      color: white;
+      border: 2px solid white;
       padding: 0.5em 1.5em;
       text-decoration: none;
       display: inline-block;
       transition: all 0.3s ease;
     }
-    
+
     .back a:hover {
-      background-color: black;
+      background-color: white;
       color: black;
     }
-    
-    @keyframes fadeInDown {
+
+    /* ANIMAZIONI */
+
+    @keyframes fadeIn {
       from {
         opacity: 0;
-        transform: translateY(-20px);
+        transform: translateY(15px);
       }
       to {
         opacity: 1;
         transform: translateY(0);
       }
     }
-    
-    h1 {
-      animation: fadeInDown 1s ease 0.2s forwards;
-      opacity: 0;
+
+    .intro {
+      animation: fadeIn 0.8s ease forwards;
     }
-    
-    .lang-section {
-      animation: fadeInDown 1s ease forwards;
-      opacity: 0;
+
+    .progetto {
+      animation: fadeIn 0.8s ease forwards;
     }
-    
-    .lang-section:nth-child(2) {
-      animation-delay: 0.5s;
-    }
-    
-    .lang-section:nth-child(3) {
-      animation-delay: 1s;
-    }
-    
-    .lang-section p {
-      animation: fadeInDown 0.8s ease forwards;
-      opacity: 0;
-    }
-    
-    .lang-section p:nth-child(2) { animation-delay: 0.3s; }
-    .lang-section p:nth-child(3) { animation-delay: 0.6s; }
-    .lang-section p:nth-child(4) { animation-delay: 0.9s; }
-    .lang-section p:nth-child(5) { animation-delay: 1.2s; }
-    .lang-section p:nth-child(6) { animation-delay: 1.5s; }
-    .lang-section p:nth-child(7) { animation-delay: 1.8s; }
-    
-    .back {
-      animation: fadeInDown 1s ease 2s forwards;
-      opacity: 0;
-    }
-    
-    /* Solo per PC */
-    @media (min-width: 768px) {
-      .hero {
-        background-attachment: fixed;
-      }
-    }
-    
-    /* Solo per cellulare */
+
+    /* CELLULARE */
+
     @media (max-width: 767px) {
+
       .hero {
-        background-attachment: scroll;
-        min-height: 40vh;
-        align-items: flex-end;
-        padding: 0;
-        background-position: 90% center
+        height: 35vh;
+        min-height: 200px;
       }
-      
-      .content {
-        background-color: transparent;
-        padding: 2em 1.5em;
-        width: 100%;
-        max-width: 100%;
-      }
-      
-      body {
-        background-color: #1a1a1a;
-      }
-      
-      h1 {
+
+      .hero h1 {
         font-size: 2em;
-        margin-bottom: 0.5em;
       }
-      
-      p {
+
+      .container {
+        padding: 2.5em 1.5em;
+      }
+
+      .intro {
+        font-size: 0.9em;
+        margin-bottom: 3em;
+      }
+
+      .progetto {
+        margin-bottom: 3em;
+        padding-bottom: 2.5em;
+      }
+
+      .progetto-artista {
+        font-size: 0.85em;
+      }
+
+      .progetto-titolo {
+        font-size: 1.6em;
+        margin-bottom: 1em;
+      }
+
+      .progetto-foto img {
+        max-height: 300px;
+      }
+
+      .progetto-formazione {
         font-size: 0.9em;
       }
-      
-      .lang-header {
-        font-size: 1.3em;
+
+      .progetto-testo {
+        font-size: 0.9em;
+        line-height: 1.7;
       }
-      
-      .back a {
-        margin-top: 1em;
+
+      .progetto-link {
+        font-size: 0.9em;
       }
+
     }
+
   </style>
 </head>
+
 <body>
+
+  <!-- HERO -->
+
   <div class="hero">
-    <div class="content">
-      <h1>Bio</h1>
-      
-      <div class="lang-section">
-        <div class="lang-header">🇮🇹 Italiano</div>
-        <p>Simone Locarni è una delle grandi promesse del nuovo jazz europeo. Nato a Verbania ma cresciuto a Mergozzo, inizia lo studio del pianoforte all'età di 6 anni, e si perfeziona in pianoforte classico al Conservatorio Giuseppe Verdi di Milano. Affascinato dalle figure di Tom Waits e Keith Jarrett, si avvicina al jazz all'età di 12 anni, formandosi con Ramberto Ciammarughi, Franco D'Andrea e Umberto Petrin.</p>
-
-        <p>A partire dal 2016 inizia ad esibirsi nei principali festival jazz italiani al fianco di artisti italiani e internazionali come Bebo Ferra, Daniele Di Bonaventura, Michele Gori, Fabrizio Bosso, Andrea Andreoli, Tino Tracanna, Paolo Fresu, Fabrizio Sferra, Paolo Tomelleri, Roberto Dani, Hector Costita, John B. Arnold, Yuri Goloubev, Asaf Sirkis, Mark Lockheart, Javier Girotto, Ana Pilat e Klaus Gesing. Nel 2018, a soli 19 anni, è ospite degli Italian Jazz Days di New York, grazie a una borsa di studio conferitagli dal Festival internazionale del jazz della Spezia.</p>
-
-        <p>Nel 2018 esce il suo primo disco Playin' Tenco in quartetto con Stefano Solani, Mario Biasio e Nicola Stranieri, incentrato sulle musiche del cantautore omonimo; nel 2021 viene invece pubblicato Ten Stops, secondo disco solista che vede la partecipazione di Andrea Dulbecco, Bebo Ferra e Riccardo Fioravanti.</p>
-
-        <p>Nell'agosto 2022 vince lo Spoleto Europe Jazz Award in qualità di Miglior Talento Jazz Europeo, mentre a dicembre riceve la Menzione Speciale di Tomorrow's Jazz, il premio dedicato ai giovani talenti del jazz italiano promosso da Veneto Jazz e dal Ministero della cultura, "per l'approccio compositivo e improvvisativo".<br>
-        Nel 2023 esce Blies, terzo disco solista e primo in piano solo, seguito da un tour che oltre a diverse parti d'Italia tocca anche Svizzera, Germania e Portogallo.</p>
-
-        <p>A febbraio 2024 vince la XXI edizione del Concorso nazionale "Chicco Bettinardi" di Piacenza per Giovani Talenti del Jazz Italiano nella categoria solisti, conquistando anche il Premio del Pubblico. Nel mese di marzo invece vince il 14th European Young Artists' Jazz Award indetto dall'Internationale Jazzwoche Burghausen, primo vincitore come musicista solista nella storia del premio; inaugura inoltre la 53ma edizione del festival con un concerto in piano solo alla Wackerhalle di Burghausen, storica sede della manifestazione, in apertura al concerto di Ron Carter.<br>
-        A giugno 2024 vince infine il Premio della Critica della XXVIII edizione del Premio Internazionale Massimo Urbani.</p>
-
-        <p>Nel luglio 2025 viene invitato da Mario Brunello come artist in residence di Stresa Festival, dove collabora con artisti del calibro di Javier Girotto e Richard Galliano e compone per l'occasione Suite for a Lake, opera inedita per pianoforte, quartetto d'archi e tromba dedicata al Lago Maggiore ed eseguita in anteprima assoluta con il Quartetto Noûs e Fulvio Sigurtà.</p>
-      </div>
-      
-      <div class="lang-section">
-        <div class="lang-header">🇬🇧 English</div>
-        <p>Simone Locarni is one of the great promises of the new European jazz scene. Born in Verbania but raised in Mergozzo, he began studying piano at the age of 6, and perfected his classical piano skills at the Giuseppe Verdi Conservatory in Milan. Fascinated by the figures of Tom Waits and Keith Jarrett, he approached jazz at the age of 12, training with Ramberto Ciammarughi, Franco D'Andrea and Umberto Petrin.</p>
-
-        <p>Starting from 2016, he began performing at the main Italian jazz festivals alongside Italian and international artists such as Bebo Ferra, Daniele Di Bonaventura, Michele Gori, Fabrizio Bosso, Andrea Andreoli, Tino Tracanna, Paolo Fresu, Fabrizio Sferra, Paolo Tomelleri, Roberto Dani, Hector Costita, John B. Arnold, Yuri Goloubev, Asaf Sirkis, Mark Lockheart, Javier Girotto, Ana Pilat and Klaus Gesing. In 2018, at just 19 years old, he was a guest at the Italian Jazz Days in New York, thanks to a scholarship awarded by the International Jazz Festival of La Spezia.</p>
-
-        <p>In 2018 his first album Playin' Tenco was released in quartet with Stefano Solani, Mario Biasio and Nicola Stranieri, focused on the music of the eponymous singer-songwriter; in 2021 Ten Stops was published, his second solo album featuring Andrea Dulbecco, Bebo Ferra and Riccardo Fioravanti.</p>
-
-        <p>In August 2022 he won the Spoleto Europe Jazz Award as Best European Jazz Talent, while in December he received the Special Mention of Tomorrow's Jazz, the award dedicated to young Italian jazz talents promoted by Veneto Jazz and the Ministry of Culture, "for his compositional and improvisational approach".<br>
-        In 2023 Blies was released, his third solo album and first solo piano recording, followed by a tour that touched not only various parts of Italy but also Switzerland, Germany and Portugal.</p>
-
-        <p>In February 2024 he won the XXI edition of the National Competition "Chicco Bettinardi" of Piacenza for Young Talents of Italian Jazz in the soloists category, also winning the Audience Award. In March he won the 14th European Young Artists' Jazz Award organized by the Internationale Jazzwoche Burghausen, the first winner as a solo musician in the history of the award; he also inaugurated the 53rd edition of the festival with a solo piano concert at the Wackerhalle in Burghausen, the historic venue of the event, opening for Ron Carter's concert.<br>
-        In June 2024 he finally won the Critics' Award of the XXVIII edition of the Massimo Urbani International Prize.</p>
-
-        <p>In July 2025 he was invited by Mario Brunello as artist in residence at Stresa Festival, where he collaborated with artists of the caliber of Javier Girotto and Richard Galliano and composed for the occasion Suite for a Lake, an unpublished work for piano, string quartet and trumpet dedicated to Lake Maggiore and performed in world premiere with the Quartetto Noûs and Fulvio Sigurtà.</p>
-      </div>
-      
-      <div class="back">
-        <a href="/">← Home</a>
-      </div>
-    </div>
+    <h1>Projects</h1>
   </div>
+
+
+  <div class="container">
+
+    <!-- INTRO -->
+
+    <div class="intro">
+      Nelle info è possibile accedere a press kit, showreel e rider tecnico dei singoli spettacoli.
+    </div>
+
+
+    <!-- 01 BELONGING -->
+
+    <div class="progetto">
+
+      <div class="progetto-artista">
+        Simone Locarni
+      </div>
+
+      <div class="progetto-titolo">
+        Belonging
+      </div>
+
+      <div class="progetto-foto">
+        <img src="../images/belonging.jpg" alt="Simone Locarni - Belonging">
+      </div>
+
+      <div class="progetto-formazione">
+        Simone Locarni - pianoforte
+      </div>
+
+      <div class="progetto-testo">
+        Dopo l'acclamato Blies, disco in piano solo vincitore del 14th European Young Artists' Jazz Award di Burghausen e seguito da una serie di concerti in tutta Italia e in Europa, Locarni torna a raccontarsi in piano solo con il suo nuovo recital Belonging. Un viaggio dove le nuove composizioni di Locarni sottendono all'unico desiderio per l'appunto di raccontare in musica soltanto ciò che è intimamente suo e che più gli appartiene, svincolandosi da canoni e da ogni forma di cliché. Riferimenti alla musica classica da Scarlatti a Mompou, alle sue terre, alla letteratura: attraverso le sue composizioni e i suoi riferimenti Locarni si apre quindi al pubblico in maniera inedita, totale e sincera.
+      </div>
+
+      <a href="#" class="progetto-link">Info →</a>
+
+    </div>
+
+
+    <!-- 02 ALIANTI -->
+
+    <div class="progetto">
+
+      <div class="progetto-artista">
+        Simone Locarni - Tom Arthurs
+      </div>
+
+      <div class="progetto-titolo">
+        Alianti
+      </div>
+
+      <div class="progetto-foto">
+        <img src="../images/alianti.jpg" alt="Simone Locarni e Tom Arthurs - Alianti">
+      </div>
+
+      <div class="progetto-formazione">
+        Simone Locarni - pianoforte<br>
+        Tom Arthurs - tromba
+      </div>
+
+      <div class="progetto-testo">
+        Complici le comuni frequentazioni in area svizzera e nel Verbano, i voli di Tom Arthurs e Simone Locarni si intrecciano nel febbraio 2024. Da allora viaggiano in duo sulla stessa rotta, seguendo traiettorie diverse e valorizzando le proprie diversità, volteggiando ora con estrema libertà e ora con il massimo rigore, tra il sacro e il profano, tra composizioni originali e riferimenti più o meno velati alla musica classica. Un concerto di due musicisti liberi, dinamici e attenti allo spazio e alla libertà dell’altro, come due alianti in volo.
+      </div>
+
+      <div class="progetto-testo">
+        In primavera del 2025 è uscito il loro primo lavoro discografico, “Alianti”, prodotto da Mario Caccia per Abeat Records e registrato nello studio Artesuono di Stefano Amerio a Udine.
+      </div>
+
+      <a href="#" class="progetto-link">Info →</a>
+
+    </div>
+
+
+    <!-- 03 RADICI -->
+
+    <div class="progetto">
+
+      <div class="progetto-artista">
+        Mediterranean Waves ft. Javier Girotto
+      </div>
+
+      <div class="progetto-titolo">
+        Radici
+      </div>
+
+      <div class="progetto-foto">
+        <img src="../images/radici.jpg" alt="Mediterranean Waves ft. Javier Girotto - Radici">
+      </div>
+
+      <div class="progetto-testo">
+        Il progetto “Radici” nasce da un incontro generazionale ma ancor più da un incontro di storie, culture e territori diversi. Le composizioni originali di questo progetto rispecchiano pienamente questi tre mondi: il primo è rappresentato da Javier Girotto, nome internazionale del jazz che porta con sé tutto il calore e l’energia del Sudamerica, il secondo da Michele Sannelli, giovane vibrafonista pugliese di stanza a Milano che rappresenta invece un Mediterraneo ora dirompente e ora più riflessivo, e il terzo da Simone Locarni, giovanissimo pianista verbanese che riflette invece la calma ma anche la vitalità di una zona di confine tra laghi, montagne e la vicina Svizzera. Le tre anime dei compositori confluiscono quindi in un concerto di estrema varietà e ricchezza, mettendo in comune e in profonda comunicazione le proprie sensibilità e, per l’appunto, le proprie radici.
+      </div>
+
+      <div class="progetto-testo">
+        Il gruppo è attivo da diverso tempo, partecipando alle principali rassegne jazz italiane (da Bari in Jazz a Stresa Festival, da Piacenza Jazz Fest a Trieste Loves Jazz) e riscuotendo ovunque il plauso del pubblico e della critica specializzata, come testimoniano recensioni autorevoli come quelle di Musica Jazz. Il disco, prodotto da Encore Music, è uscito nell'autunno 2026.
+      </div>
+
+      <a href="#" class="progetto-link">Info →</a>
+
+    </div>
+
+
+    <!-- 04 OMAGGIO A TOM WAITS -->
+
+    <div class="progetto">
+
+      <div class="progetto-artista">
+        Simone Locarni - Simone Massaron
+      </div>
+
+      <div class="progetto-titolo">
+        Omaggio a Tom Waits
+      </div>
+
+      <div class="progetto-foto">
+        <img src="../images/tom-waits.jpg" alt="Simone Locarni e Simone Massaron - Omaggio a Tom Waits">
+      </div>
+
+      <div class="progetto-testo">
+        Due tra gli artisti più eclettici del jazz italiano rileggono insieme l’universo di Tom Waits con il loro sguardo personale e imprevedibile. Dai blues più ruvidi alle grandi ballate, passando per il folk e le derive sperimentali, Locarni e Massaron offrono un omaggio sincero e profondo, capace di restituire la molteplicità e la visionarietà del catalogo waitsiano.
+      </div>
+
+      <a href="#" class="progetto-link">Info →</a>
+
+    </div>
+
+
+    <!-- HOME -->
+
+    <div class="back">
+      <a href="/">← Home</a>
+    </div>
+
+  </div>
+
 </body>
 </html>
