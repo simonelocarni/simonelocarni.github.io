@@ -100,30 +100,39 @@
       overflow: hidden;
     }
 
-    .progetto-foto img {
-      display: block;
-      width: 100%;
-      height: auto;
-      max-height: 450px;
-      object-fit: cover;
-      transition: transform 0.5s ease;
-    }
+   .progetto-foto img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 450px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
 
-    /* Inquadratura singole fotografie - solo PC */
+/* REGOLAZIONE FOTO SINGOLE - PC */
 @media (min-width: 768px) {
+
   .progetto-foto img {
     height: 450px;
-    max-height: 450px;
+    max-height: none;
   }
 
-  <img src="../images/belonging.jpg" alt="Belonging" style="object-position: center 45%;">
+  .progetto-foto img[src$="belonging.jpg"] {
+    object-position: center 45%;
+  }
 
-<img src="../images/alianti.jpg" alt="Alianti" style="object-position: center 40%;">
+  .progetto-foto img[src$="alianti.jpg"] {
+    object-position: center 40%;
+  }
 
-<img src="../images/radici.jpg" alt="Radici" style="object-position: center 40%;">
+  .progetto-foto img[src$="radici.jpg"] {
+    object-position: center 40%;
+  }
 
-<img src="../images/tom-waits.jpg" alt="Tom Waits" style="object-position: center 10%;">
-
+  .progetto-foto img[src$="tom-waits.jpg"] {
+    object-position: center 10%;
+  }
+}
     .progetto-foto img:hover {
       transform: scale(1.015);
     }
