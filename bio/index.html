@@ -14,40 +14,6 @@
 
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
 
-  /* CORREZIONE FONT E PULSANTI SU CELLULARE */
-@media (max-width: 767px) {
-
-  .progetto-testo,
-  .progetto-formazione,
-  .progetto-artista,
-  .progetto-link {
-    font-family: 'Playfair Display', Georgia, serif !important;
-  }
-
-  .progetto-testo {
-    font-size: 1em !important;
-    line-height: 1.6 !important;
-  }
-
-  .progetto-formazione {
-    font-size: 1em !important;
-    line-height: 1.8 !important;
-  }
-
-  a.progetto-link {
-    display: inline-block !important;
-    font-family: 'Playfair Display', Georgia, serif !important;
-    font-size: 0.95em !important;
-    font-weight: 400 !important;
-    color: white !important;
-    background: transparent !important;
-    border: 1px solid white !important;
-    padding: 0.5em 1.5em !important;
-    text-decoration: none !important;
-    margin-top: 0.5em !important;
-  }
-
-}
   <style>
 
     * {
@@ -134,39 +100,41 @@
       overflow: hidden;
     }
 
-   .progetto-foto img {
-  display: block;
-  width: 100%;
-  height: auto;
-  max-height: 450px;
-  object-fit: cover;
-  transition: transform 0.5s ease;
-}
+    .progetto-foto img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 450px;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
 
-/* REGOLAZIONE FOTO SINGOLE - PC */
-@media (min-width: 768px) {
+    /* REGOLAZIONE FOTO SINGOLE - PC */
 
-  .progetto-foto img {
-    height: 450px;
-    max-height: none;
-  }
+    @media (min-width: 768px) {
 
-  .progetto-foto img[src$="belonging.jpg"] {
-    object-position: center 40%;
-  }
+      .progetto-foto img {
+        height: 450px;
+        max-height: none;
+      }
 
-  .progetto-foto img[src$="alianti.jpg"] {
-    object-position: center 30%;
-  }
+      .progetto-foto img[src$="belonging.jpg"] {
+        object-position: center 40%;
+      }
 
-  .progetto-foto img[src$="radici.jpg"] {
-    object-position: center 40%;
-  }
+      .progetto-foto img[src$="alianti.jpg"] {
+        object-position: center 30%;
+      }
 
-  .progetto-foto img[src$="tom-waits.jpg"] {
-    object-position: center 0%;
-  }
-}
+      .progetto-foto img[src$="radici.jpg"] {
+        object-position: center 40%;
+      }
+
+      .progetto-foto img[src$="tom-waits.jpg"] {
+        object-position: center 0%;
+      }
+    }
+
     .progetto-foto img:hover {
       transform: scale(1.015);
     }
@@ -306,6 +274,42 @@
 
     }
 
+    /* CORREZIONE FONT E PULSANTI SU CELLULARE */
+
+    @media (max-width: 767px) {
+
+      .progetto-testo,
+      .progetto-formazione,
+      .progetto-artista,
+      .progetto-link {
+        font-family: 'Playfair Display', Georgia, serif !important;
+      }
+
+      .progetto-testo {
+        font-size: 1em !important;
+        line-height: 1.6 !important;
+      }
+
+      .progetto-formazione {
+        font-size: 1em !important;
+        line-height: 1.8 !important;
+      }
+
+      a.progetto-link {
+        display: inline-block !important;
+        font-family: 'Playfair Display', Georgia, serif !important;
+        font-size: 0.95em !important;
+        font-weight: 400 !important;
+        color: white !important;
+        background: transparent !important;
+        border: 1px solid white !important;
+        padding: 0.5em 1.5em !important;
+        text-decoration: none !important;
+        margin-top: 0.5em !important;
+      }
+
+    }
+
   </style>
 </head>
 
@@ -317,7 +321,6 @@
     <h1>Progetti</h1>
   </div>
 
-
   <div class="container">
 
     <!-- INTRO -->
@@ -325,7 +328,6 @@
     <div class="intro">
       Nelle info è possibile accedere a press kit, showreel e rider tecnico dei singoli spettacoli.
     </div>
-
 
     <!-- 01 BELONGING -->
 
@@ -354,7 +356,6 @@
       <a href="#" class="progetto-link">Info →</a>
 
     </div>
-
 
     <!-- 02 ALIANTI -->
 
@@ -388,7 +389,6 @@
       <a href="#" class="progetto-link">Info →</a>
 
     </div>
-
 
     <!-- 03 RADICI -->
 
@@ -426,7 +426,6 @@
 
     </div>
 
-
     <!-- 04 OMAGGIO A TOM WAITS -->
 
     <div class="progetto">
@@ -455,7 +454,6 @@
       <a href="#" class="progetto-link">Info →</a>
 
     </div>
-
 
     <!-- HOME -->
 
